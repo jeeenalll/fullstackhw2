@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahara</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #fdfdfd;
+      color: #111;
+      padding: 30px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border: 4px solid #111;
+      padding: 20px;
+      background: #ffdd57;
+      box-shadow: 8px 8px 0 #111;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+      color: #111;
+      padding: 8px 14px;
+      border: 3px solid #111;
+      background: #fff;
+      box-shadow: 4px 4px 0 #111;
+      transition: 0.2s;
+    }
+
+    nav a:hover {
+      box-shadow: 0 0 0 #111;
+      transform: translate(4px, 4px);
+    }
+
+    .hero {
+      margin-top: 40px;
+      padding: 50px;
+      border: 4px solid #111;
+      background: #00e0ff;
+      box-shadow: 10px 10px 0 #111;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      font-weight: 900;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    .products {
+      margin-top: 50px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      border: 4px solid #111;
+      padding: 20px;
+      background: #fff;
+      box-shadow: 8px 8px 0 #111;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: translate(5px, 5px);
+      box-shadow: 0 0 0 #111;
+    }
+
+    .card h3 {
+      font-size: 1.4rem;
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      font-size: 1.2rem;
+      font-weight: 900;
+      margin-bottom: 15px;
+    }
+
+    button {
+      border: 3px solid #111;
+      background: #ff4d6d;
+      padding: 10px 15px;
+      font-weight: 900;
+      cursor: pointer;
+      box-shadow: 4px 4px 0 #111;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      transform: translate(3px, 3px);
+      box-shadow: 0 0 0 #111;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      text-align: center;
+      border: 4px solid #111;
+      background: #caffbf;
+      box-shadow: 8px 8px 0 #111;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SAHARA</h1>
+    <nav>
+      <a href="#">Shop</a>
+      <a href="#">About</a>
+      <a href="#">Cart</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Bold Shopping, Brutal Style</h2>
+    <p>Welcome to Sahara — where products pop and design hits hard.</p>
+  </section>
+
+  <section class="products">
+    <div class="card">
+      <h3>Desert Sneakers</h3>
+      <p>Street-ready comfort with Sahara vibes.</p>
+      <div class="price">₹2,499</div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Neo Tote Bag</h3>
+      <p>Minimal. Loud. Useful.</p>
+      <div class="price">₹999</div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Brutalist Hoodie</h3>
+      <p>Oversized energy, maximum impact.</p>
+      <div class="price">₹1,899</div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <h3>Solar Sunglasses</h3>
+      <p>Sharp design for sharp minds.</p>
+      <div class="price">₹1,299</div>
+      <button>Add to Cart</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Sahara Store — Built Different.
+  </footer>
+</body>
+</html>
